@@ -1,75 +1,45 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# my-dapp
->>>>>>> 0815e2b5b8e2a761a07928b5dd57a28b3da4369f
-"# my-dapp" 
+ Project Description
+The Certificate Verification DApp is a decentralized application built on the Ethereum blockchain to securely verify digital certificates using SHA-256 hashing and smart contract validation.
+Users can upload any certificate, the DApp generates its hash locally, and then the smart contract stores & verifies this hash on-chain.
+Each successful certificate verification rewards the user with a custom ERC-20 token, which is automatically added to their MetaMask wallet.
+This ensures tamper-proof, transparent, and blockchain-backed certificate verification, suitable for academic certificates, experience letters, training proofs, and more.
+ Features
+Secure Certificate Verification
+SHA-256 hashing done locally in the browser
+No file upload to server → complete privacy
+Hash stored and validated on blockchain
+ERC-20 Token Reward System
+Upon successful verification, smart contract mints tokens
+Tokens automatically appear in MetaMask
+Encourages user engagement
+MetaMask Integration
+Transaction approvals handled via MetaMask
+Smooth Web3 interaction using Ethers.js / Web3.js
+📄 Two-step Verification
+Add certificate hash to blockchain
+Verify certificate and receive tokens
+🚀 Decentralized & Transparent
+Immutable storage
+Publicly verifiable hash
+No central authority required
+🛠️ Steps to Deploy the Smart Contract
+1️⃣ Install Dependencies
+npm install
+Steps to Deploy the Smart Contract (Remix IDE)
+Visit: https://remix.ethereum.org/
+open certificate.sol in Remix IDE
+Compile the Contract
+Go to Solidity Compiler
+Select appropriate compiler version
+Click Compile
+Connect MetaMask
+Switch MetaMask to your ethereum hoodie network
+Deploy Contract
+Go to Deploy & Run panel
+Environment → Injected Provider (MetaMask)
+Select your Certificate contract
+Click Deploy
+Confirm in MetaMask
+Copy Deployed Contract Address
+After deployment, Remix will show the contract address.
+Copy it and paste it into certificat frontend configuration.
